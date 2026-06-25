@@ -1,0 +1,88 @@
+/*Efeitos Globais*/
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.container-topo {
+    width: 100%;
+    position: fixed;
+    z-index: 1;
+}
+
+.container-banner{
+    height: 100vh;
+    background-image: url('download-arquivos-do-projeto/assets/parallax-imagem1.png');
+}
+
+.container-image {
+    background-image: url('download-arquivos-do-projeto/assets/parallax-imagem1.png');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.lista li div{
+    width: 70%;
+    height: 1px;
+    background-color: #acacac;
+}
+
+.lista li { /* itens da lista */
+    position: relative;
+}
+
+.lista li div { /* tarja */
+    width: 70%;
+    height: 1px;
+    position: absolute;
+    right: 0;
+    left: 0;
+    bottom: 50%;
+    background-color: #acacac
+}
+
+.lista li p { /* parágrafos */
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.container-rodape {
+    position: relative;
+}
+
+.container-rodape a {
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    right: 50px;
+    bottom: 80px;
+}
+
+.container-parallax1,
+.container-parallax2,
+.container-parallax3,
+.container-parallax4 {
+   position: relative;
+   background-position: center;
+   background-size: cover;
+   background-attachment: fixed;
+}
+
+.secao-informacoes{
+    background-image: url('download-arquivos-do-projeto/assets/parallax-imagem2.jpg');
+    background-image: url('download-arquivos-do-projeto/assets/parallax-imagem3.jpg');
+
+}
+
+.secao-contatos{
+    background-image: url('download-arquivos-do-projeto/assets/parallax-imagem4.png');
+}
+
+.secao-horarios{
+    background-image: url('download-arquivos-do-projeto/assets/cafeteria.jpg');
+}
+
+
+
